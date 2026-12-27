@@ -234,12 +234,7 @@
 
   .pill.coin-button{ cursor:pointer; }
   .pill.coin-button:active{ transform:translateY(2px); box-shadow:0 1px 0 var(--line); }
-  .coin-plus{
-    width:18px; height:18px; border-radius:50%; display:grid; place-items:center;
-    background:linear-gradient(180deg,#ffd94d,#f5a400); color:#4a2c00;
-    font-size:15px; line-height:1; font-weight:900; margin-left:1px;
-  }
-  .premium-card,.profile-card{
+  .premium-card{
     width:100%; text-align:left; border-radius:24px; padding:15px 17px;
     display:flex; gap:13px; align-items:center; position:relative; overflow:hidden;
   }
@@ -248,22 +243,16 @@
     background:linear-gradient(135deg,#ffe89a,#ffc93c 68%,#f5a400);
     box-shadow:0 14px 30px rgba(190,125,0,.25), inset 0 2px 0 rgba(255,255,255,.65);
   }
-  .profile-card{
-    border:2px solid var(--line); color:var(--ink); background:var(--surface);
-    box-shadow:0 3px 0 var(--line);
-  }
-  .premium-card:active,.profile-card:active{ transform:translateY(2px); }
-  .premium-card .feature-ic,.profile-card .feature-ic{
+  .premium-card:active:active{ transform:translateY(2px); }
+  .premium-card .feature-ic .feature-ic{
     flex:0 0 auto; width:50px; height:50px; border-radius:16px; display:grid; place-items:center;
   }
   .premium-card .feature-ic{ background:rgba(255,255,255,.55); color:#8a5a00; box-shadow:inset 0 2px 0 rgba(255,255,255,.7); }
-  .profile-card .feature-ic{ background:var(--arrow-soft); color:var(--arrow); }
   .feature-ic svg{ width:28px; height:28px; }
-  .premium-card b,.profile-card b{ font-size:19px; font-weight:900; display:block; line-height:1.15; }
-  .premium-card span,.profile-card span{ font-size:13px; font-weight:750; display:block; line-height:1.35; }
-  .profile-card .feature-sub{ color:var(--muted); }
-  .premium-card .go,.profile-card .go{ margin-left:auto; flex:0 0 auto; opacity:.75; }
-  .premium-card .go svg,.profile-card .go svg{ width:20px; height:20px; }
+  .premium-card b b{ font-size:19px; font-weight:900; display:block; line-height:1.15; }
+  .premium-card span span{ font-size:13px; font-weight:750; display:block; line-height:1.35; }
+  .premium-card .go .go{ margin-left:auto; flex:0 0 auto; opacity:.75; }
+  .premium-card .go svg .go svg{ width:20px; height:20px; }
 
   .help h3{ margin:0 0 6px; font-size:17px; font-weight:900; }
   .help p{ margin:0; color:var(--muted); font-size:14px; line-height:1.55; font-weight:600; }
@@ -582,84 +571,6 @@
   .task-card .small-btn{ width:100%; }
   .premium-note{ color:var(--muted); font-size:12.5px; font-weight:700; line-height:1.45; margin:13px 2px 0; }
 
-  /* ---------- Coin Shop (TEST packs, shared Tingle Loop Studio design) ---------- */
-  .modal.shop{ max-width:620px; max-height:90dvh; display:flex; flex-direction:column; overflow:hidden; }
-  .shop-note{
-    background:var(--gold-soft); border:1.5px dashed var(--gold); border-radius:14px;
-    padding:11px 13px; font-size:13px; font-weight:700; line-height:1.55; margin-bottom:12px;
-  }
-  .shop-msg{ display:none; border-radius:14px; padding:11px 13px; font-size:13.5px; font-weight:800; line-height:1.55; margin-bottom:12px;
-    background:var(--arrow-soft); border:2px solid var(--arrow); }
-  .shop-msg.show{ display:block; }
-  .shop-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:6px 0 12px; }
-  .pack-card{
-    position:relative; min-width:0; border:2px solid var(--line); background:var(--surface2);
-    border-radius:18px; padding:16px 12px 13px; text-align:center; font-weight:900; color:var(--ink);
-  }
-  .pack-card.popular{ border-color:var(--gold); box-shadow:0 0 0 3px var(--gold-soft); }
-  .pack-card:active{ transform:translateY(2px); }
-  .pack-coins{ display:block; font-size:24px; line-height:1.1; }
-  .pack-coins small{ display:block; font-size:12px; color:var(--muted); letter-spacing:.04em; text-transform:uppercase; margin-top:2px; }
-  .pack-price{
-    display:inline-block; margin-top:10px; padding:7px 16px; border-radius:999px; color:#3a2400;
-    background:linear-gradient(130deg,#ffd94d,#f5a400); font-size:15px;
-  }
-  .pack-tag{
-    position:absolute; top:-10px; left:50%; transform:translateX(-50%); white-space:nowrap;
-    background:#c93434; color:#fff; font-size:11px; font-weight:900; letter-spacing:.04em;
-    padding:3px 10px; border-radius:999px;
-  }
-  .shop-earn{ background:var(--surface2); border:2px solid var(--line); border-radius:18px; padding:13px 14px; }
-  .shop-earn b{ font-size:16.5px; font-weight:900; display:block; line-height:1.25; }
-  .shop-earn p{ margin:3px 0 11px; color:var(--muted); font-size:13.5px; font-weight:650; line-height:1.45; }
-
-  .profile-head{ display:flex; align-items:center; gap:14px; margin-bottom:17px; }
-  .avatar{
-    width:64px; height:64px; flex:0 0 auto; border-radius:20px; display:grid; place-items:center;
-    color:#fff; background:linear-gradient(150deg,var(--primary1),var(--primary2));
-    box-shadow:0 4px 0 rgba(0,0,0,.2), inset 0 2px 0 rgba(255,255,255,.4);
-  }
-  .avatar svg{ width:36px; height:36px; }
-  .profile-head h2{ margin:0; }
-  .profile-head p{ margin:3px 0 0; color:var(--muted); font-weight:800; font-size:13.5px; }
-  .profile-stats{ display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-bottom:16px; }
-  .profile-stats div{ background:var(--surface2); border:2px solid var(--line); border-radius:16px; padding:11px 13px; }
-  .profile-stats b{ display:block; font-size:21px; font-weight:900; line-height:1.15; }
-  .profile-stats span{ color:var(--muted); font-size:12.5px; font-weight:800; }
-  .google-btn{
-    width:100%; min-height:56px; border-radius:17px; border:2px solid var(--line);
-    background:var(--surface); box-shadow:0 3px 0 var(--line);
-    display:flex; align-items:center; justify-content:center; gap:11px;
-    font-size:17px; font-weight:900;
-  }
-  .google-btn:active{ transform:translateY(2px); box-shadow:0 1px 0 var(--line); }
-  .google-g{ font-size:24px; font-weight:900; color:#4285f4; line-height:1; }
-  .account-note{
-    margin:12px 0 16px; padding:12px 14px; border-radius:15px;
-    background:var(--arrow-soft); color:var(--ink); font-size:13px; font-weight:750; line-height:1.5;
-  }
-  .account-status{ min-height:20px; color:var(--arrow); font-size:13.5px; font-weight:900; text-align:center; margin:9px 0 0; }
-
-  #adOverlay{ z-index:75; }
-  .modal.ad-sheet{ max-width:430px; padding:24px 24px calc(24px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); text-align:center; }
-  .ad-label{ display:inline-block; font-size:12px; font-weight:900; letter-spacing:.06em; text-transform:uppercase; color:var(--gold); background:var(--gold-soft); border:1.5px solid var(--gold); padding:4px 10px; border-radius:999px; }
-  .ad-visual{
-    height:190px; margin:17px 0; border-radius:22px; overflow:hidden; position:relative;
-    display:grid; place-items:center; color:#fff;
-    background:linear-gradient(140deg,#123f4a,#066f69 58%,#12b5a0);
-    box-shadow:inset 0 2px 0 rgba(255,255,255,.35);
-  }
-  .ad-visual::after{ content:""; position:absolute; width:180px; height:180px; border:24px solid rgba(255,255,255,.12); border-radius:50%; right:-55px; top:-65px; }
-  .ad-tiles{ display:flex; gap:9px; position:relative; z-index:1; }
-  .ad-tiles span{ width:58px; height:58px; border-radius:17px; display:grid; place-items:center; background:linear-gradient(180deg,#fff,#dcefe9); color:#077d72; box-shadow:0 5px 0 rgba(0,0,0,.22); }
-  .ad-tiles span:nth-child(2){ background:linear-gradient(180deg,#ffe89a,#ffc93c); color:#8a5a00; transform:translateY(-9px); }
-  .ad-tiles svg{ width:42px; height:42px; }
-  .ad-sheet h2{ font-size:27px; font-weight:900; margin:0 0 5px; }
-  .ad-sheet p{ color:var(--muted); font-weight:750; font-size:14px; line-height:1.5; margin:0; }
-  .ad-progress{ height:13px; border-radius:999px; background:var(--surface2); border:2px solid var(--line); overflow:hidden; margin:18px 0 8px; }
-  .ad-progress i{ display:block; width:0%; height:100%; background:linear-gradient(90deg,#f5a400,#ffd94d); }
-  .ad-count{ font-weight:900; color:var(--muted); font-size:13.5px; margin-bottom:15px; }
-
   /* ---------- Rewards & Quests (daily track, quests, album) ---------- */
   .rewards-card{
     width:100%; text-align:left; border-radius:24px; padding:15px 17px;
@@ -799,7 +710,6 @@
     .daily{ order:5; }
     .rewards-card{ order:6; }
     .premium-card{ order:7; }
-    .profile-card{ order:8; }
     .help{ order:9; width:100%; }
     .premium-scroll{ padding-left:16px; padding-right:16px; }
     .task-grid{ grid-template-columns:1fr; }
@@ -833,74 +743,14 @@
     .board.enter .arrow-btn{ animation:none; }
   }
 
-  /* Login / profile: pinned to the top-right corner of the main
-     screen, where players look for their account. On wide screens
-     it sits above the board column; on phones it is the last item
-     in the top brand row, so the coin HUD below is untouched and
-     the one-screen board sizing does not change. */
-  .corner-actions{
-    position:absolute; top:22px; right:20px; z-index:6;
-    display:flex; align-items:center; gap:8px;
-  }
-  .login-btn{
-    display:inline-flex; align-items:center; gap:8px; height:44px;
-    padding:0 15px 0 6px; border:0; border-radius:999px; color:#fff;
-    background:linear-gradient(180deg, var(--primary1), var(--primary2));
-    box-shadow:0 3px 0 rgba(0,0,0,.22), inset 0 2px 0 rgba(255,255,255,.35);
-    text-align:left; max-width:190px;
-  }
-  .login-btn:active{ transform:translateY(2px); box-shadow:0 1px 0 rgba(0,0,0,.22); }
-  .login-btn .login-avatar{
-    flex:0 0 auto; width:32px; height:32px; border-radius:50%;
-    display:grid; place-items:center; background:rgba(255,255,255,.24);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.45);
-  }
-  .login-btn .login-avatar svg{ width:20px; height:20px; }
-  .login-btn .login-text{ min-width:0; }
-  .login-btn b{
-    display:block; font-size:14.5px; font-weight:900; line-height:1.1;
-    white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
-  }
-  .login-btn small{
-    display:block; font-size:10.5px; font-weight:800; line-height:1.15;
-    color:#eafff8; white-space:nowrap;
-  }
   .brand-name{ min-width:0; }
-  @media (min-width: 821px){
-    /* keep the status row clear of the corner login button */
-    .game{ padding-top:56px; }
-  }
   @media (max-width: 820px){
     .brand{ gap:6px; }
     .brand .spacer{ display:none; }
     .brand-name{ flex:1 1 auto; }
     .brand strong{ font-size:13.5px; line-height:1.15; }
-    .login-btn{
-      position:static; flex:0 0 auto; height:36px; gap:6px;
-      padding:0 11px 0 4px; max-width:132px;
-    }
-    .login-btn .login-avatar{ width:27px; height:27px; }
-    .login-btn .login-avatar svg{ width:17px; height:17px; }
-    .login-btn b{ font-size:13px; }
-    .login-btn small{ font-size:10px; }
+    .brand .icon-btn{ min-width:34px; padding:0 7px; }
   }
-  /* ---------- Notifications: bell, inbox, reminders, toasts ---------- */
-  .bell-btn{
-    position:relative; flex:0 0 auto; width:44px; height:44px; min-width:44px;
-    padding:0; border-radius:50%;
-  }
-  .bell-btn svg{ width:21px; height:21px; }
-  .bell-badge{
-    position:absolute; top:-5px; right:-5px; min-width:21px; height:21px;
-    padding:0 5px; border-radius:999px; display:none; place-items:center;
-    background:#c93434; color:#fff; border:2px solid var(--surface);
-    font-size:11px; font-weight:900; line-height:1; box-shadow:0 2px 6px rgba(0,0,0,.2);
-  }
-  .bell-badge.show{ display:grid; }
-  .modal.notifications{ max-width:620px; max-height:90dvh; display:flex; flex-direction:column; overflow:hidden; }
-  .notification-scroll{ overflow-y:auto; padding:2px 22px calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
-  .inbox-tools{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
-  .inbox-tools p{ margin:0; color:var(--muted); font-size:13px; font-weight:800; flex:1 1 150px; }
   .mini-btn{
     min-height:38px; border:2px solid var(--line); background:var(--surface2);
     border-radius:999px; padding:0 13px; font-weight:900; font-size:13px;
@@ -909,118 +759,6 @@
   .mini-btn:active:not(:disabled){ transform:translateY(1px); box-shadow:0 1px 0 var(--line); }
   .mini-btn:disabled{ opacity:.45; cursor:default; box-shadow:none; }
   .mini-btn.primary{ color:#fff; border-color:transparent; background:linear-gradient(180deg,var(--primary1),var(--primary2)); }
-  .notification-list{ display:flex; flex-direction:column; gap:9px; }
-  .notification-item{
-    display:grid; grid-template-columns:46px 1fr; gap:12px; align-items:start;
-    background:var(--surface2); border:2px solid var(--line); border-radius:19px; padding:12px;
-  }
-  .notification-item.unread{ background:var(--surface); border-color:var(--arrow); box-shadow:0 3px 0 var(--arrow-soft); }
-  .notification-item.read{ opacity:.76; }
-  .notification-ic{
-    width:46px; height:46px; border-radius:15px; display:grid; place-items:center;
-    background:var(--arrow-soft); color:var(--arrow);
-  }
-  .notification-ic svg{ width:25px; height:25px; }
-  .notification-item[data-type="reward"] .notification-ic{ background:var(--gold-soft); color:var(--gold); }
-  .notification-item[data-type="streak"] .notification-ic{ background:#ffe4d3; color:#d94f04; }
-  .notification-item[data-type="achievement"] .notification-ic{ background:#ece3ff; color:#6d28d9; }
-  .notification-copy{ min-width:0; }
-  .notification-title-row{ display:flex; align-items:flex-start; gap:8px; }
-  .notification-title-row b{ flex:1; min-width:0; font-size:16px; font-weight:900; line-height:1.2; }
-  .unread-dot{ flex:0 0 auto; width:9px; height:9px; margin-top:5px; border-radius:50%; background:#c93434; }
-  .notification-copy p{ margin:3px 0 0; color:var(--muted); font-size:13.5px; font-weight:700; line-height:1.45; }
-  .notification-time{ display:block; margin-top:5px; color:var(--muted); font-size:12px; font-weight:850; }
-  .notification-actions{ display:flex; gap:7px; flex-wrap:wrap; margin-top:9px; }
-  .notification-empty{
-    text-align:center; padding:34px 20px; border:2px dashed var(--line);
-    border-radius:20px; background:var(--surface2);
-  }
-  .notification-empty .notification-ic{ margin:0 auto 10px; }
-  .notification-empty b{ display:block; font-size:18px; font-weight:900; }
-  .notification-empty p{ margin:4px auto 0; max-width:340px; color:var(--muted); font-size:13.5px; font-weight:700; line-height:1.5; }
-  .notify-section{ margin-top:18px; }
-  .notify-section:first-child{ margin-top:0; }
-  .notify-section > h3{ font-size:18px; font-weight:900; margin:0 0 9px; }
-  .notify-rows{ display:flex; flex-direction:column; gap:9px; }
-  .notify-row{
-    display:flex; align-items:center; gap:13px; background:var(--surface2);
-    border:2px solid var(--line); border-radius:18px; padding:12px 13px;
-  }
-  .notify-row-copy{ flex:1; min-width:0; }
-  .notify-row b{ display:block; font-size:15.5px; font-weight:900; line-height:1.2; }
-  .notify-row p{ margin:2px 0 0; color:var(--muted); font-size:12.5px; font-weight:700; line-height:1.4; }
-  .notify-switch{
-    position:relative; flex:0 0 auto; width:54px; height:32px; min-height:32px;
-    border:2px solid var(--line); border-radius:999px; background:var(--surface); padding:0;
-  }
-  .notify-switch::after{
-    content:""; position:absolute; top:3px; left:3px; width:22px; height:22px;
-    border-radius:50%; background:var(--muted); transition:transform .18s ease, background .18s ease;
-  }
-  .notify-switch[aria-checked="true"]{ background:var(--arrow-soft); border-color:var(--arrow); }
-  .notify-switch[aria-checked="true"]::after{ transform:translateX(22px); background:var(--arrow); }
-  .notify-switch:disabled{ opacity:.42; cursor:default; }
-  .time-grid{ display:grid; grid-template-columns:1fr 1fr; gap:9px; }
-  .time-field{
-    display:block; background:var(--surface2); border:2px solid var(--line);
-    border-radius:18px; padding:11px 13px; min-width:0;
-  }
-  .time-field.wide{ grid-column:1 / -1; }
-  .time-field span{ display:block; font-size:12.5px; font-weight:900; color:var(--muted); margin-bottom:5px; }
-  .time-field input{
-    width:100%; min-height:44px; border:2px solid var(--line); border-radius:13px;
-    background:var(--surface); color:var(--ink); font:800 16px inherit; padding:0 10px;
-  }
-  .time-field input:disabled{ opacity:.45; }
-  .permission-box,.anti-spam-box{
-    border-radius:18px; padding:14px 15px; font-size:13.5px; font-weight:700; line-height:1.55;
-  }
-  .permission-box{ background:var(--arrow-soft); border:2px solid var(--arrow); }
-  .permission-box b{ display:block; font-size:16px; font-weight:900; margin-bottom:3px; }
-  .permission-box p{ margin:0; }
-  .permission-status{ display:block; margin:9px 0; font-weight:900; color:var(--arrow); }
-  .permission-actions{ display:flex; gap:8px; flex-wrap:wrap; }
-  .anti-spam-box{ background:var(--gold-soft); border:1.5px dashed var(--gold); margin-top:12px; }
-  .anti-spam-box b{ font-weight:900; }
-  .notify-feedback{ min-height:20px; margin:9px 2px 0; color:var(--arrow); font-size:13px; font-weight:900; }
-  .toast-stack{
-    position:fixed; z-index:120; top:calc(12px + env(safe-area-inset-top, 0px));
-    left:50%; transform:translateX(-50%); width:min(430px, calc(100vw - 24px));
-    display:flex; flex-direction:column; gap:8px; pointer-events:none;
-  }
-  .app-toast{
-    pointer-events:auto; width:100%; display:grid; grid-template-columns:42px 1fr;
-    gap:11px; align-items:center; text-align:left; color:var(--ink);
-    background:var(--surface); border:2px solid var(--arrow); border-radius:19px;
-    padding:10px 13px 10px 10px; box-shadow:0 16px 38px rgba(0,0,0,.24);
-    animation:toastIn .28s cubic-bezier(.2,1.25,.3,1);
-  }
-  .app-toast .notification-ic{ width:42px; height:42px; border-radius:13px; }
-  .app-toast b{ display:block; font-size:15px; font-weight:900; line-height:1.2; }
-  .app-toast span span{ display:block; color:var(--muted); font-size:12.5px; font-weight:750; line-height:1.35; margin-top:2px; }
-  .app-toast.leaving{ opacity:0; transform:translateY(-8px); transition:opacity .22s ease, transform .22s ease; }
-  @keyframes toastIn{ from{ opacity:0; transform:translateY(-14px) scale(.97); } }
-  @media (max-width:820px){
-    .corner-actions{ position:static; flex:0 0 auto; gap:5px; }
-    .bell-btn{ width:34px; height:34px; min-width:34px; }
-    .bell-btn svg{ width:18px; height:18px; }
-    .brand .icon-btn{ min-width:34px; padding:0 7px; }
-    .notification-scroll{ padding-left:16px; padding-right:16px; }
-  }
-  @media (max-width:420px){
-    .brand{ gap:5px; }
-    .brand-mark{ width:31px; height:31px; }
-    .brand strong{ font-size:12.5px; }
-    .login-btn{ padding-right:9px; max-width:112px; }
-    .notification-item{ grid-template-columns:42px 1fr; gap:10px; padding:11px; }
-    .notification-ic{ width:42px; height:42px; }
-    .time-grid{ grid-template-columns:1fr 1fr; }
-  }
-  @media (prefers-reduced-motion: reduce){
-    .app-toast{ animation:none; }
-    .notify-switch::after{ transition:none; }
-  }
-
   /* ---------- Update: calendar, practice, achievements, accessibility ---------- */
   body.dark-mode{ color-scheme:dark; }
   body.light-mode{ color-scheme:light; }
@@ -1133,18 +871,16 @@
   .ach-row.claimed{ opacity:.72; }
   .ach-row b{ font-size:15.5px; font-weight:900; display:block; line-height:1.2; }
   .ach-row p{ margin:2px 0 0; color:var(--muted); font-size:13px; font-weight:700; line-height:1.4; }
-  .result-share,.result-login{
+  .result-share{
     display:none; width:100%; margin-bottom:11px; padding:12px 14px; border-radius:14px;
     font-size:14px; font-weight:900; text-align:center; cursor:pointer;
   }
   .result-share{ background:var(--surface2); border:2px solid var(--arrow); color:var(--arrow); }
-  .result-login{ background:var(--gold-soft); border:2px solid var(--gold); color:var(--ink); }
-  .result-share.show,.result-login.show{ display:block; }
+  .result-share.show.show{ display:block; }
   .settings-scroll{ overflow-y:auto; max-height:calc(90dvh - 190px); padding-right:2px; }
   #settingsOverlay .modal.sheet{ max-height:92dvh; }
   @media (max-width:820px){
     .calendar-card{ order:6; } .practice-card{ order:7; } .stats-card{ order:8; }
-    .rewards-card{ order:9; } .premium-card{ order:10; } .profile-card{ order:11; } .help{ order:12; }
     .cal-day{ min-height:40px; font-size:14px; border-radius:11px; }
     .stats-grid{ grid-template-columns:repeat(3,1fr); }
     .ach-row{ grid-template-columns:42px 1fr; }
@@ -1166,21 +902,12 @@
       <span class="spacer"></span>
       <button class="icon-btn" id="pauseBtn" title="Pause" aria-label="Pause"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.4" height="14" rx="1.6"/><rect x="13.6" y="5" width="4.4" height="14" rx="1.6"/></svg></button>
       <button class="icon-btn" id="settingsBtn" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></button>
-      <span class="corner-actions">
-        <button class="icon-btn bell-btn" id="notificationsBtn" title="Notifications" aria-label="Notifications">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 9.5a6 6 0 1 0-12 0c0 6-2.5 7.5-2.5 7.5h17S18 15.5 18 9.5"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg>
-          <span class="bell-badge" id="notificationsBadge" aria-hidden="true"></span>
-        </button>
-        <button class="login-btn" id="loginBtn" title="Profile and login" aria-label="Login. Currently playing as Guest Player">
-          <span class="login-avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/></svg></span>
-          <span class="login-text"><b id="loginLabel">Login</b><small id="loginState">Guest</small></span>
-        </button>
-      </span>
+      
     </div>
     <div class="hud">
       <button class="pill coin-button" id="coinPill" title="Coins earned in game" aria-label="Coins earned in game">
         <svg class="coin-ic" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" fill="currentColor" opacity=".28"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.6" stroke="currentColor" stroke-width="2.2"/></svg>
-        <span id="coinCount">180</span><span class="coin-plus" aria-hidden="true">+</span>
+        <span id="coinCount">180</span>
       </button>
       <span class="pill">
         <svg class="star-ic" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg>
@@ -1286,16 +1013,7 @@
       <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>
     </button>
 
-    <button class="profile-card" id="profileBtn">
-      <span class="feature-ic">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/></svg>
-      </span>
-      <span>
-        <b>Profile</b>
-        <span class="feature-sub" id="profileCardSub">Guest Player · saved on this device</span>
-      </span>
-      <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></span>
-    </button>
+    
 
     <section class="card help">
       <h3 data-i18n="how"></h3>
@@ -1395,7 +1113,7 @@
     <div class="up-next" id="resultNext"></div>
     <button type="button" class="result-rewards" id="resultRewards"></button>
     <button type="button" class="result-share" id="resultShare">Share result</button>
-    <button type="button" class="result-login" id="resultLogin">First board cleared! Progress is saved on this device.</button>
+    
     <button class="btn-primary" id="resultPrimary"></button>
     <div class="btn-row">
       <button class="btn-ghost" id="resultSecondary"></button>
@@ -1443,8 +1161,8 @@
       <button class="menu-btn" id="setContrast">High contrast <span class="state"></span></button>
       <button class="menu-btn" id="setMotion">Reduced motion <span class="state"></span></button>
       <button class="menu-btn" id="setDark">Dark mode <span class="state"></span></button>
-      <button class="menu-btn" id="setNotifications">Notifications <span class="state"></span></button>
-      <button class="menu-btn" id="setProfile">Profile <span class="state">Guest</span></button>
+      
+      
       <button class="menu-btn" id="setHelp">How to play</button>
       <button class="menu-btn danger" id="setReset">Reset progress</button>
       <div class="confirm-box" id="resetConfirm">
@@ -1496,74 +1214,13 @@
   </div>
 </div>
 
-<div class="overlay" id="shopOverlay">
-  <div class="modal shop" role="dialog" aria-modal="true" aria-labelledby="shopTitle">
-    <div class="modal-head">
-      <div>
-        <h2 id="shopTitle">Coin Shop</h2>
-        <p>Coin packs for Daily Rewards, hints, Magic and themes.</p>
-      </div>
-      <button class="close-btn" id="closeShop" aria-label="Close">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
-      </button>
-    </div>
-    <div class="premium-scroll" id="shopBody"></div>
-  </div>
-</div>
 
-<div class="overlay" id="profileOverlay">
-  <div class="modal sheet" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
-    <div class="profile-head">
-      <span class="avatar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4"/></svg></span>
-      <span>
-        <h2 id="profileTitle">Guest Player</h2>
-        <p id="profileMode">Guest mode · progress saved on this device</p>
-      </span>
-    </div>
-    <div class="profile-stats" id="profileStats"></div>
-    <button class="google-btn" id="googleLoginBtn"><span class="google-g" aria-hidden="true">G</span> Continue as Guest</button>
-    <p class="account-status" id="accountStatus" aria-live="polite"></p>
-    <p class="account-note">Your progress is saved locally on this device, so it survives closing and reopening the game. In the published app, Google Play Games or Firebase will also connect this same snapshot to the player&rsquo;s ID for cloud restore across devices. No account is needed to play.</p>
-    <button class="btn-primary" id="profileClose">Keep playing</button>
-  </div>
-</div>
 
-<div class="overlay" id="adOverlay">
-  <div class="modal ad-sheet" role="dialog" aria-modal="true" aria-labelledby="adTitle">
-    <span class="ad-label">Reward</span>
-    <div class="ad-visual" aria-hidden="true">
-      <div class="ad-tiles">
-        <span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34 V11"/><path d="M10.5 18.5 L20 8.5 L29.5 18.5"/></svg></span>
-        <span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate(90deg)"><path d="M20 34 V11"/><path d="M10.5 18.5 L20 8.5 L29.5 18.5"/></svg></span>
-        <span><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate(270deg)"><path d="M20 34 V11"/><path d="M10.5 18.5 L20 8.5 L29.5 18.5"/></svg></span>
-      </div>
-    </div>
-    <h2 id="adTitle">Your coin reward is almost ready</h2>
-    <p>Your coin reward is ready.</p>
-    <div class="ad-progress"><i id="adProgressFill"></i></div>
-    <div class="ad-count" id="adCount"></div>
-    <button class="btn-ghost" id="adCancel" style="width:100%">Cancel</button>
-  </div>
-</div>
 
-<div class="overlay" id="notificationsOverlay">
-  <div class="modal notifications" role="dialog" aria-modal="true" aria-labelledby="notificationsTitle">
-    <div class="modal-head">
-      <div>
-        <h2 id="notificationsTitle">Notifications</h2>
-        <p>Rewards, quests, and gentle reminders &mdash; never a flood.</p>
-      </div>
-      <button class="close-btn" id="closeNotifications" aria-label="Close notifications">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg>
-      </button>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Notification views">
-      <button id="notificationInboxTab" class="active" role="tab" aria-selected="true">Inbox</button>
-      <button id="notificationSettingsTab" role="tab" aria-selected="false">Reminder settings</button>
-    </div>
-    <div class="notification-scroll" id="notificationsBody"></div>
-  </div>
-</div>
+
+
+
+
 
 
 <div class="overlay" id="calendarOverlay">
@@ -1611,7 +1268,7 @@
   </div>
 </div>
 
-<div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
 
 <script>
 "use strict";
@@ -1630,26 +1287,14 @@ var MAGIC_COST = 40;
 var CONTINUE_COST = 30;
 var UNDO_COST = 10;
 var FREE_UNDOS = 3;
-/* Shared Tingle Loop coin rules: coins come from play itself,
-   a daily check-in, and a limited number of optional rewarded
-   ads. Premium content is unlocked with coins, never forced. */
+/* Coins come from play itself and a daily check-in.
+   Premium content is unlocked with coins, never forced. */
 var COIN_ECONOMY = {
   dailyCheckIn:40,
   activePlaySeconds:120,
   activePlayCoins:8,
-  rewardedAdCoins:50,
-  rewardedAdsPerDay:3,
-  sampleAdSeconds:5,
   taskReplayReward:15
 };
-/* Coin Shop packs — TEST/sample only until publish. Real purchases
-   will run through Google Play Billing; no real charge now. */
-var COIN_PACKS = [
-  { coins:500,   price:"$0.99" },
-  { coins:1500,  price:"$2.99", tag:"Most Popular" },
-  { coins:4000,  price:"$6.99" },
-  { coins:10000, price:"$14.99" }
-];
 var THEMES = [
   { id:"meadow", name:"Meadow", price:0,   bg:"linear-gradient(140deg,#8fe0cd,#d9f5e6)", arrow:"#077d72" },
   { id:"candy",  name:"Candy Pop", price:120, bg:"linear-gradient(140deg,#ffb3d9,#e4dcff)", arrow:"#bd1c78" },
@@ -1852,17 +1497,12 @@ var state = {
   combo:0, lastCorrect:0, els:{}, exitTimers:{},
   vibration:true, bestTimes:{}, dailyDate:"", seenHelp:false, refillTimer:null,
   activeTaskId:null, unlockedTasks:{}, completedTasks:{},
-  lastCheckInDate:"", adRewardDate:"", adRewardsToday:0,
-  activePlaySeconds:0, playCoinProgress:0, adTimer:null,
+  lastCheckInDate:"",
+  activePlaySeconds:0, playCoinProgress:0,
   checkInCount:0, lastVisitDate:"", comebackPending:false,
   questDate:"", dailyStats:{ wins:0, arrows:0, gold:0, comboBest:0, stars:0, daily:0, shapeWins:0, cleanWins:0 },
-  claimedQuests:{}, questNotified:{}, questBonusClaimed:false, chestsClaimedToday:0,
+  claimedQuests:{}, questSeen:{}, questBonusClaimed:false, chestsClaimedToday:0,
   weeklyKey:"", weeklyWins:0, claimedWeekly:{}, stickers:{}, claimedCollection:{},
-  notifications:[], notificationSeq:0, notificationKeys:{},
-  notificationSettings:{ enabled:true, reminderTime:"19:00", quietStart:"22:00", quietEnd:"08:00",
-    types:{ reward:true, streak:true, quest:true, achievement:true } },
-  notificationPushDate:"", notificationPushCount:0, notificationReminderDate:"",
-  account:{ provider:"guest", id:null, displayName:"Guest Player" },
   /* Update: daily calendar, practice, achievements, accessibility */
   dailyHistory:{}, dailyProtected:{}, dailyStreakShield:0, shieldEarnedDate:"",
   bestDailyStreak:0, dailyPlayDate:"", isCatchUp:false,
@@ -1873,7 +1513,7 @@ var state = {
   achievementsClaimed:{}, achievementsUnlocked:{},
   settings:{ music:false, boldArrows:false, highContrast:false,
     reducedMotion:false, darkMode:null },
-  firstClearDone:false, loginPromptShown:false,
+  firstClearDone:false,
   lastClearedCell:null, lastClearedAt:0
 };
 
@@ -1882,9 +1522,7 @@ var state = {
    stored durably in localStorage on this device, so levels,
    stars, coins, themes, quests, streaks, stickers, settings
    and achievements survive closing and reopening the game.
-   The same snapshot becomes the account payload for Google
-   Play Games or Firebase cloud restore at publishing; until
-   then this is an honest local save, not a cloud save. */
+   This is an honest local save on this device. */
 var Save = {
   key:"tingly-arrows-save-v1",
   memory:null,
@@ -1909,24 +1547,16 @@ var Save = {
       winStreak:state.winStreak, sound:state.sound, vibration:state.vibration,
       bestTimes:state.bestTimes, seenHelp:state.seenHelp,
       unlockedTasks:state.unlockedTasks, completedTasks:state.completedTasks,
-      lastCheckInDate:state.lastCheckInDate, adRewardDate:state.adRewardDate,
-      adRewardsToday:state.adRewardsToday,
+      lastCheckInDate:state.lastCheckInDate,
       activePlaySeconds:Math.floor(state.activePlaySeconds),
       playCoinProgress:Math.floor(state.playCoinProgress),
       checkInCount:state.checkInCount, lastVisitDate:state.lastVisitDate,
       comebackPending:state.comebackPending, questDate:state.questDate,
       dailyStats:state.dailyStats, claimedQuests:state.claimedQuests,
-      questNotified:state.questNotified, questBonusClaimed:state.questBonusClaimed,
+      questSeen:state.questSeen, questBonusClaimed:state.questBonusClaimed,
       chestsClaimedToday:state.chestsClaimedToday, weeklyKey:state.weeklyKey,
       weeklyWins:state.weeklyWins, claimedWeekly:state.claimedWeekly,
       stickers:state.stickers, claimedCollection:state.claimedCollection,
-      notifications:state.notifications, notificationSeq:state.notificationSeq,
-      notificationKeys:state.notificationKeys,
-      notificationSettings:state.notificationSettings,
-      notificationPushDate:state.notificationPushDate,
-      notificationPushCount:state.notificationPushCount,
-      notificationReminderDate:state.notificationReminderDate,
-      account:state.account,
       dailyHistory:state.dailyHistory, dailyProtected:state.dailyProtected,
       dailyStreakShield:state.dailyStreakShield,
       shieldEarnedDate:state.shieldEarnedDate,
@@ -1938,8 +1568,7 @@ var Save = {
       achievementsClaimed:state.achievementsClaimed,
       achievementsUnlocked:state.achievementsUnlocked,
       settings:state.settings,
-      firstClearDone:state.firstClearDone,
-      loginPromptShown:state.loginPromptShown };
+      firstClearDone:state.firstClearDone };
   },
   save:function(){ try { this.write(JSON.parse(JSON.stringify(this.snapshot()))); } catch(e){} },
   load:function(){
@@ -1966,9 +1595,6 @@ var Save = {
       if (state.completedTasks[task.id]) state.unlockedTasks[task.id] = true;
     });
     state.lastCheckInDate = typeof d.lastCheckInDate === "string" ? d.lastCheckInDate : "";
-    state.adRewardDate = typeof d.adRewardDate === "string" ? d.adRewardDate : "";
-    state.adRewardsToday = state.adRewardDate === todayKey()
-      ? Math.min(COIN_ECONOMY.rewardedAdsPerDay, Math.floor(num(d.adRewardsToday, 0))) : 0;
     state.activePlaySeconds = num(d.activePlaySeconds, 0);
     state.playCoinProgress = Math.min(COIN_ECONOMY.activePlaySeconds - 1, num(d.playCoinProgress, 0));
     state.checkInCount = Math.min(7, Math.floor(num(d.checkInCount, state.lastCheckInDate ? 1 : 0)));
@@ -1979,7 +1605,7 @@ var Save = {
     state.dailyStats = defaultDailyStats();
     Object.keys(state.dailyStats).forEach(function(k){ state.dailyStats[k] = num(ds[k], 0); });
     state.claimedQuests = obj(d.claimedQuests);
-    state.questNotified = obj(d.questNotified);
+    state.questSeen = obj(d.questSeen);
     state.questBonusClaimed = !!d.questBonusClaimed;
     state.chestsClaimedToday = Math.min(3, Math.floor(num(d.chestsClaimedToday, 0)));
     state.weeklyKey = typeof d.weeklyKey === "string" ? d.weeklyKey : "";
@@ -1996,34 +1622,13 @@ var Save = {
     PREMIUM_TASKS.forEach(function(task){
       if (task.shape && state.completedTasks[task.id]) state.stickers[task.shape] = true;
     });
-    state.notifications = Array.isArray(d.notifications)
-      ? d.notifications.filter(function(n){
-          return n && typeof n === "object" &&
-            ["reward","streak","quest","achievement"].indexOf(n.type) >= 0 &&
-            typeof n.title === "string" && typeof n.body === "string";
-        }).slice(0, 40).map(function(n, i){
-          return { id:typeof n.id === "number" ? n.id : i + 1, type:n.type,
-            title:n.title.slice(0, 120), body:n.body.slice(0, 240),
-            createdAt:typeof n.createdAt === "number" && isFinite(n.createdAt) ? n.createdAt : Date.now(),
-            read:!!n.read, action:["rewards","daily","premium","themes","stats","calendar","practice"].indexOf(n.action) >= 0 ? n.action : "",
-            key:typeof n.key === "string" ? n.key : "" };
-        })
-      : [];
-    state.notificationSeq = Math.floor(num(d.notificationSeq, state.notifications.length));
-    state.notificationKeys = obj(d.notificationKeys);
-    state.notificationSettings = cleanNotificationSettings(d.notificationSettings);
-    state.notificationPushDate = typeof d.notificationPushDate === "string" ? d.notificationPushDate : "";
-    state.notificationPushCount = state.notificationPushDate === todayKey()
-      ? Math.min(2, Math.floor(num(d.notificationPushCount, 0))) : 0;
-    state.notificationReminderDate = typeof d.notificationReminderDate === "string"
-      ? d.notificationReminderDate : "";
     /* Update fields — older snapshots simply lack them, so every
        one falls back to a safe default and nothing resets. */
     state.dailyHistory = {};
     var dh = obj(d.dailyHistory);
     Object.keys(dh).forEach(function(k){
       var v = dh[k];
-      if (/^\d{4}-\d{1,2}-\d{1,2}$/.test(k) && v && typeof v === "object")
+      if (/^\d{4}-\d{1,2}-\d{1,2}$/.exec(k) && v && typeof v === "object")
         state.dailyHistory[k] = { stars:Math.min(3, Math.floor(num(v.stars, 1))),
           time:Math.floor(num(v.time, 0)), catchUp:!!v.catchUp };
     });
@@ -2039,7 +1644,7 @@ var Save = {
     state.dailyProtected = {};
     var dp = obj(d.dailyProtected);
     Object.keys(dp).forEach(function(k){
-      if (/^\d{4}-\d{1,2}-\d{1,2}$/.test(k) && dp[k]) state.dailyProtected[k] = true;
+      if (/^\d{4}-\d{1,2}-\d{1,2}$/.exec(k) && dp[k]) state.dailyProtected[k] = true;
     });
     state.dailyStreakShield = Math.min(1, Math.floor(num(d.dailyStreakShield, 0)));
     state.shieldEarnedDate = typeof d.shieldEarnedDate === "string" ? d.shieldEarnedDate : "";
@@ -2052,7 +1657,7 @@ var Save = {
       ? Math.floor(num(d.practiceCoinsToday, 0)) : 0;
     var lt = obj(d.lifetime);
     var levelClears = Object.keys(state.completed).filter(function(k){
-      return /^level-\d+$/.test(k);
+      return /^level-\d+$/.exec(k);
     }).length;
     state.lifetime = {
       boardsCleared:Math.max(Math.floor(num(lt.boardsCleared, 0)), levelClears),
@@ -2074,10 +1679,6 @@ var Save = {
     };
     state.firstClearDone = !!d.firstClearDone || state.highestCompleted > 0 ||
       Object.keys(state.dailyHistory).length > 0;
-    state.loginPromptShown = !!d.loginPromptShown || state.firstClearDone && d.v === 1;
-    // The sample never invents a signed-in identity. A published
-    // wrapper can replace this guest record after real sign-in.
-    state.account = { provider:"guest", id:null, displayName:"Guest Player" };
   },
   clear:function(){
     this.memory = null;
@@ -2601,10 +2202,7 @@ function tapArrow(id){
     }, 650);
     setMessage(state.hearts === 1 ? "Careful — one heart left!"
       : ((task && task.timeLimit) || (!task && !state.isPractice && state.mode === "timer")) ? t("blockedTimer") : t("blocked"), "warn");
-    if (!task && state.hearts === 1 && state.winStreak > 0)
-      addNotification("streak", "Your win streak is at risk",
-        "One heart left with a " + state.winStreak + "-win streak. A hint can keep the run calm.",
-        { key:"streak-risk-" + todayKey() + "-" + state.level + "-" + state.winStreak });
+
     if (task && task.maxMistakes !== undefined && state.mistakes > task.maxMistakes){
       state.finished = true;
       updateUI();
@@ -2957,10 +2555,7 @@ function showTaskWin(task){
   state.completedTasks[task.id] = true;
   state.coins += reward;
   var rewardNotices = recordBoardWin(calcStars());
-  if (firstFinish)
-    addNotification("achievement", "Premium Task complete",
-      task.name + " is finished — +" + reward + " coins earned.",
-      { key:"task-complete-" + task.id, action:"premium", toastDelay:650 });
+
   bumpCoins();
   $("resultStars").innerHTML = starSVG(true) + starSVG(true) + starSVG(true);
   $("resultTitle").textContent = task.name + " complete!";
@@ -2980,7 +2575,7 @@ function showTaskWin(task){
     : "<b>All Daily Rewards complete</b> · Crown of Calm earned";
   nx.className = "up-next show";
   showResultRewards(rewardNotices);
-  showLoginPromptIfFirst(wasFirstClear);
+
   var primary = $("resultPrimary"), secondary = $("resultSecondary");
   primary.textContent = "Daily Rewards";
   primary.onclick = function(){ closeResult(); openPremium(); };
@@ -3041,23 +2636,6 @@ function showWin(){
     state.bestDailyStreak = Math.max(state.bestDailyStreak, bestDailyStreakCalc());
   }
   var rewardNotices = recordBoardWin(stars);
-  if (state.isDaily){
-    if (!state.isCatchUp) resolveNotificationKey("daily-challenge-" + todayKey());
-    if (!prev)
-      addNotification("quest",
-        state.isCatchUp ? "Catch-up Daily complete" : "Daily Challenge complete",
-        (state.isCatchUp
-          ? "Daily #" + dailyNumberFor(playDate) + " is repaired — your streak is safe. +"
-          : "Today's shape board is done — +") + reward + " coins earned.",
-        { key:"daily-complete-" + playDate, action:"calendar", toastDelay:650 });
-  } else if (!prev && (state.level === 1 || state.level % 25 === 0)){
-    addNotification("achievement",
-      state.level === 1 ? "First board cleared" : "Level " + state.level + " milestone",
-      state.level === 1
-        ? "Your Tingly Arrows journey is underway."
-        : "You reached a new milestone in the 1,000-level journey.",
-      { key:"level-milestone-" + state.level, toastDelay:650 });
-  }
   $("resultStars").innerHTML = starSVG(stars>=1) + starSVG(stars>=2) + starSVG(stars>=3);
   $("resultTitle").textContent = state.isCatchUp ? "Catch-up complete!"
     : state.isDaily ? t("dailyWin") : t("win");
@@ -3083,7 +2661,7 @@ function showWin(){
   } else { nx.className = "up-next"; nx.textContent = ""; }
   showResultRewards(rewardNotices);
   if (state.isDaily) showShareResult(shareDailyText(playDate, stars));
-  showLoginPromptIfFirst(wasFirstClear);
+
   bumpCoins();
   var primary = $("resultPrimary"), secondary = $("resultSecondary");
   if (state.isCatchUp){
@@ -3232,9 +2810,7 @@ function renderThemes(){
         state.coins -= th.price;
         state.unlockedThemes[th.id] = true;
         confettiBurst();
-        addNotification("achievement", "New theme unlocked",
-          th.name + " is yours and ready on the board.",
-          { key:"theme-" + th.id, action:"themes" });
+
       }
       state.theme = th.id;
       document.body.dataset.theme = th.id;
@@ -3256,14 +2832,10 @@ function updateDailyTimer(){
   el.textContent = "2X COINS · ENDS IN " + Math.floor(mins/60) + "H " + (mins % 60) + "M";
 }
 
-/* ---------------- Coins, Daily Rewards, profile ---------------- */
+/* ---------------- Coins and Daily Rewards ---------------- */
 
 function refreshDailyCoinState(){
   ensureRetentionPeriods();
-  if (state.adRewardDate !== todayKey()){
-    state.adRewardDate = todayKey();
-    state.adRewardsToday = 0;
-  }
 }
 function coinSVG(){
   return '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" opacity=".25"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.6" stroke="currentColor" stroke-width="2.2"/></svg>';
@@ -3304,37 +2876,19 @@ function renderPremium(){
   var checkedIn = state.lastCheckInDate === todayKey();
   var playProgress = Math.min(COIN_ECONOMY.activePlaySeconds, Math.floor(state.playCoinProgress));
   var playPct = Math.round(playProgress / COIN_ECONOMY.activePlaySeconds * 100);
-  var adsLeft = Math.max(0, COIN_ECONOMY.rewardedAdsPerDay - state.adRewardsToday);
   $("earnList").innerHTML =
     '<div class="earn-row"><span class="earn-ic gold">' + coinSVG() + '</span>' +
       '<span><b>7-day check-in</b><p>Rewards grow from +40 to +300 coins, and missing a day never resets your place. See the full track in Rewards &amp; Quests.</p></span>' +
       '<button class="small-btn gold" id="checkInBtn"' + (checkedIn ? ' disabled' : '') + '>' +
       (checkedIn ? 'Claimed today' : 'Claim +' + nextCheckInReward()) + '</button></div>' +
     '<div class="earn-row"><span class="earn-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2.5h6"/></svg></span>' +
-      '<span><b>Active play</b><p>+' + COIN_ECONOMY.activePlayCoins + ' coins every ' +
-      Math.round(COIN_ECONOMY.activePlaySeconds / 60) + ' minutes on a board \u00b7 ' +
-      fmtTime(playProgress) + ' of ' + fmtTime(COIN_ECONOMY.activePlaySeconds) + '</p>' +
-      '<span class="earn-progress"><i style="width:' + playPct + '%"></i></span></span>' +
-      '<span class="auto-label">Automatic</span></div>' +
-    '<div class="earn-row"><span class="earn-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg></span>' +
-      '<span><b>Rewarded ad</b><p>Optional +' + COIN_ECONOMY.rewardedAdCoins + ' coins \u00b7 ' +
-      state.adRewardsToday + ' of ' + COIN_ECONOMY.rewardedAdsPerDay +
-      ' used today. Sample ad here; AdMob connects in the published app.</p></span>' +
-      '<button class="small-btn" id="rewardedAdBtn"' + (adsLeft ? '' : ' disabled') + '>' +
-      (adsLeft ? 'Watch reward' : 'Limit reached') + '</button></div>' +
-    '<div class="earn-row"><span class="earn-ic gold">' + coinSVG() + '</span>' +
-      '<span><b>Coin Shop</b><p>Want coins faster? See the coin packs (test prices \u2014 no real charge in this sample).</p></span>' +
-      '<button class="small-btn gold" id="openShopBtn">Open Coin Shop</button></div>';
-  $("openShopBtn").addEventListener("click", function(){
-    $("premiumOverlay").classList.remove("open");
-    openShop();
-  });
+      '<span><b>Active play</b><p>+' + COIN_ECONOMY.activePlayCoins + ' coins every ' + Math.round(COIN_ECONOMY.activePlaySeconds / 60) + ' minutes on a board</p></span>' +
+      '<span class="auto-label">Automatic</span></div>';
 
   if (!checkedIn) $("checkInBtn").addEventListener("click", function(){
     claimCheckIn();
     renderPremium();
   });
-  if (adsLeft) $("rewardedAdBtn").addEventListener("click", startSampleAd);
 
   var grid = $("taskGrid");
   grid.innerHTML = "";
@@ -3383,88 +2937,19 @@ function openPremium(){
   $("premiumOverlay").classList.add("open");
 }
 function fmtCoins(n){ return Number(n).toLocaleString("en-US"); }
-function openShop(){ renderShop(); $("shopOverlay").classList.add("open"); }
-function renderShop(msg){
-  var html =
-    '<div class="coin-balance">' + coinSVG() +
-    "<span><b>" + fmtCoins(state.coins) + " coins</b><br><span>Your balance</span></span></div>" +
-    '<div class="shop-note"><b>TEST shop \u2014 sample only.</b> Prices are shown for testing. ' +
-    "At publish, real purchases will happen through Google Play Billing. No real charge now \u2014 " +
-    "tapping a pack adds clearly labelled TEST coins so you can try everything.</div>" +
-    '<div class="shop-msg' + (msg ? " show" : "") + '" id="shopMsg" aria-live="polite">' + (msg || "") + "</div>" +
-    '<div class="shop-grid">';
-  COIN_PACKS.forEach(function(pack, i){
-    html += '<button type="button" class="pack-card' + (pack.tag ? " popular" : "") + '" data-pack="' + i +
-      '" aria-label="' + fmtCoins(pack.coins) + " TEST coins, " + pack.price + (pack.tag ? ", " + pack.tag : "") + '">' +
-      (pack.tag ? '<span class="pack-tag">' + pack.tag + "</span>" : "") +
-      '<span class="pack-coins">' + fmtCoins(pack.coins) + "<small>coins</small></span>" +
-      '<span class="pack-price">' + pack.price + "</span></button>";
-  });
-  html += "</div>" +
-    '<div class="shop-earn"><b>Earn coins free</b>' +
-    "<p>Playing still earns plenty: the 7-day check-in, daily quests, Calm Chests, the weekly challenge, active play time, wins, golden arrows, combos and the sample rewarded ad. The shop is only a shortcut.</p>" +
-    '<button type="button" class="small-btn" id="shopEarnBtn">Earn free coins</button></div>';
-  $("shopBody").innerHTML = html;
-  Array.prototype.forEach.call(document.querySelectorAll(".pack-card"), function(btn){
-    btn.addEventListener("click", function(){ buyTestPack(COIN_PACKS[+btn.dataset.pack]); });
-  });
-  $("shopEarnBtn").addEventListener("click", function(){
-    $("shopOverlay").classList.remove("open");
-    openPremium();
-    $("premiumOverlay").querySelector(".premium-scroll").scrollTop = 0;
-  });
-  $("shopBody").scrollTop = 0;
-}
-function buyTestPack(pack){
-  if (!pack) return;
-  state.coins += pack.coins;
-  bumpCoins(); Save.save(); updateUI();
-  renderShop("<b>+" + fmtCoins(pack.coins) + " TEST coins added.</b> This is a sample \u2014 no real charge. " +
-    "At publish, this pack (" + pack.price + ") will be bought through Google Play Billing.");
-  setMessage("+" + fmtCoins(pack.coins) + " TEST coins \u2014 sample shop, no real charge", "good");
-}
-function closeSampleAd(){
-  clearInterval(state.adTimer);
-  state.adTimer = null;
-  $("adOverlay").classList.remove("open");
-}
-function startSampleAd(){
-  refreshDailyCoinState();
-  if (state.adTimer || state.adRewardsToday >= COIN_ECONOMY.rewardedAdsPerDay) return;
-  var total = COIN_ECONOMY.sampleAdSeconds * 1000;
-  var startedAt = Date.now();
-  $("adOverlay").classList.add("open");
-  function draw(){
-    var elapsed = Date.now() - startedAt;
-    var pct = Math.min(100, elapsed / total * 100);
-    $("adProgressFill").style.width = pct + "%";
-    $("adCount").textContent = elapsed >= total
-      ? "Reward ready"
-      : "Reward in " + Math.ceil((total - elapsed) / 1000) + "s \u00b7 +" + COIN_ECONOMY.rewardedAdCoins + " coins";
-    if (elapsed >= total){
-      closeSampleAd();
-      state.adRewardDate = todayKey();
-      state.adRewardsToday++;
-      state.coins += COIN_ECONOMY.rewardedAdCoins;
-      bumpCoins(); confettiBurst();
-      ensureAudio(); tone(1046.5, 0.4, 0.06, "sine", 0); tone(1567.98, 0.55, 0.05, "sine", 0.09);
-      setMessage("Rewarded ad complete \u2014 +" + COIN_ECONOMY.rewardedAdCoins + " coins", "good");
-      renderPremium(); updateUI();
-    }
-  }
-  draw();
-  state.adTimer = setInterval(draw, 100);
-}
+
+
+
+
+
 
 /* ---------------- Rewards & Quests ----------------
    Reasons to stay a little longer and to come back tomorrow,
    without pressure: a forgiving 7-day check-in track (missing
    a day never resets it), three daily quests, a Calm Chest
    every 3 boards, a weekly challenge, a shape-sticker album,
-   and a welcome-back bonus after a break. Everything is
-   earned by playing; nothing here needs an ad or a purchase.
-   All of it lives in the same Save snapshot, so the published
-   app keeps it with the player's account. */
+   and a welcome-back bonus after a break. Everything is earned by playing.
+   All of it lives in the same Save snapshot on this device. */
 
 var CHECKIN_REWARDS = [40, 60, 80, 110, 140, 180, 300];
 var COMEBACK_COINS = 150;
@@ -3544,7 +3029,7 @@ function ensureRetentionPeriods(){
     state.questDate = today;
     state.dailyStats = defaultDailyStats();
     state.claimedQuests = {};
-    state.questNotified = {};
+    state.questSeen = {};
     state.questBonusClaimed = false;
     state.chestsClaimedToday = 0;
   }
@@ -3628,7 +3113,7 @@ function grantRewardCoins(amount, msg, type, title){
   tone(1567.98, 0.55, 0.045, "sine", 0.16);
   buzz([18, 50, 18]);
   setMessage(msg, "good");
-  addNotification(type || "reward", title || "Reward claimed", msg + ".", { action:"rewards" });
+
   updateUI();
   if ($("rewardsOverlay").classList.contains("open")) renderRewards();
 }
@@ -3639,7 +3124,7 @@ function claimCheckIn(){
   var day = state.checkInCount + 1;
   state.checkInCount++;
   state.lastCheckInDate = todayKey();
-  resolveNotificationKey("daily-reward-" + todayKey());
+
   grantRewardCoins(amount, "Day " + day + " check-in — +" + amount + " coins", "reward", "Daily reward claimed");
   return amount;
 }
@@ -3659,49 +3144,35 @@ function recordBoardWin(stars){
   if (state.shape && !state.stickers[state.shape.id]){
     state.stickers[state.shape.id] = true;
     notices.push("new " + state.shape.en + " sticker for your album");
-    addNotification("achievement", "New shape sticker",
-      "The " + state.shape.en + " sticker joined your album.",
-      { key:"sticker-" + state.shape.id, action:"rewards", toastDelay:650 });
+
   }
   todaysQuestIds().forEach(function(id){
-    if (questComplete(id) && !state.claimedQuests[id] && !state.questNotified[id]){
-      state.questNotified[id] = true;
+    if (questComplete(id) && !state.claimedQuests[id] && !state.questSeen[id]){
+      state.questSeen[id] = true;
       notices.push("quest done: " + DAILY_QUESTS[id].title + " (+" + DAILY_QUESTS[id].reward + ")");
-      addNotification("quest", "Quest complete",
-        DAILY_QUESTS[id].title + " is done — claim +" + DAILY_QUESTS[id].reward + " coins.",
-        { key:"quest-ready-" + todayKey() + "-" + id, action:"rewards", toastDelay:650 });
+
     }
   });
-  if (allQuestsComplete() && !state.questBonusClaimed && !state.questNotified.bonus){
-    state.questNotified.bonus = true;
+  if (allQuestsComplete() && !state.questBonusClaimed && !state.questSeen.bonus){
+    state.questSeen.bonus = true;
     notices.push("all 3 quests done (+" + QUEST_BONUS_COINS + " bonus)");
-    addNotification("quest", "All daily quests complete",
-      "Your +" + QUEST_BONUS_COINS + " coin quest bonus is ready to claim.",
-      { key:"quest-bonus-" + todayKey(), action:"rewards", toastDelay:650 });
+
   }
   if (st.wins % 3 === 0 && st.wins <= CHESTS_PER_DAY * 3){
     notices.push("a Calm Chest is ready (+" + CHEST_COINS + ")");
-    addNotification("reward", "Calm Chest ready",
-      "Three boards cleared — a chest worth +" + CHEST_COINS + " coins is waiting.",
-      { key:"chest-ready-" + todayKey() + "-" + state.chestsClaimedToday,
-        action:"rewards", toastDelay:650 });
+
   }
   if (allQuestsComplete() && state.dailyStreakShield < 1 &&
       state.shieldEarnedDate !== todayKey()){
     state.dailyStreakShield = 1;
     state.shieldEarnedDate = todayKey();
     notices.push("Streak Shield earned — it protects one missed Daily");
-    addNotification("streak", "Streak Shield earned",
-      "All 3 daily quests done. Your shield will automatically protect one missed Daily Challenge day.",
-      { key:"shield-earned-" + todayKey(), action:"calendar", toastDelay:650 });
+
   }
   WEEKLY_TIERS.forEach(function(tier){
     if (state.weeklyWins === tier.target){
       notices.push("weekly challenge " + tier.target + " boards (+" + tier.reward + ")");
-      addNotification("achievement", "Weekly milestone reached",
-        tier.target + " boards this week — claim +" + tier.reward + " coins.",
-        { key:"weekly-" + state.weeklyKey + "-" + tier.target,
-          action:"rewards", toastDelay:650 });
+
     }
   });
   checkAchievements(false);
@@ -3848,14 +3319,13 @@ function renderRewards(){
         : '<span class="auto-label">+' + m.reward + " coins</span>",
       claimed ? "quest-claimed" : done ? "quest-done" : "");
   });
-  html += '</div><p class="premium-note">Everything here is earned by playing — no ad or purchase needed. ' +
-    "The Coin Shop is only a shortcut, and taking a break never costs you progress.</p>";
+  html += '</div><p class="premium-note">Everything here is earned by playing. Taking a break never costs you progress.</p>';
 
   $("rewardsBody").innerHTML = html;
 
   if ($("comebackBtn")) $("comebackBtn").addEventListener("click", function(){
     state.comebackPending = false;
-    resolveNotificationKey("comeback-" + todayKey());
+
     grantRewardCoins(COMEBACK_COINS, "Welcome back — +" + COMEBACK_COINS + " coins", "reward", "Comeback gift claimed");
   });
   if ($("checkInClaimBtn")) $("checkInClaimBtn").addEventListener("click", claimCheckIn);
@@ -3948,10 +3418,7 @@ function applyStreakShield(){
   state.dailyProtected[yesterday] = true;
   state.dailyStreakShield = 0;
   state.bestDailyStreak = Math.max(state.bestDailyStreak, bestDailyStreakCalc());
-  addNotification("streak", "Streak Shield used",
-    "Your shield protected yesterday, so your " + currentDailyStreak() +
-    "-day Daily streak is still alive. Finish all 3 quests to earn another.",
-    { key:"shield-used-" + yesterday, action:"calendar" });
+
   Save.save();
   return true;
 }
@@ -4196,7 +3663,7 @@ function showPracticeWin(){
     : practiceCoinsLeft() + " practice coins left today · <b>next board</b> is ready when you are";
   nx.className = "up-next show";
   showResultRewards(rewardNotices);
-  showLoginPromptIfFirst(wasFirstClear);
+
   bumpCoins();
   var primary = $("resultPrimary"), secondary = $("resultSecondary");
   primary.textContent = "Next board";
@@ -4211,7 +3678,7 @@ function showPracticeWin(){
 /* ---------------- Achievements & Stats ---------------- */
 function levelsClearedCount(){
   return Object.keys(state.completed).filter(function(k){
-    return /^level-\d+$/.test(k);
+    return /^level-\d+$/.exec(k);
   }).length;
 }
 function chaptersCompletedCount(){
@@ -4299,10 +3766,7 @@ function checkAchievements(silent){
     if (achievementMetric(a.metric) >= a.target){
       state.achievementsUnlocked[a.id] = true;
       newly.push(a);
-      if (!silent)
-        addNotification("achievement", "Achievement unlocked: " + a.title,
-          a.desc + " Claim +" + a.reward + " coins in Achievements & Stats.",
-          { key:"achievement-" + a.id, action:"stats", toastDelay:900 });
+
     }
   });
   if (newly.length) Save.save();
@@ -4315,7 +3779,7 @@ function renderStats(){
     ? Math.round(state.lifetime.correctTaps / taps * 100) : 100;
   var dailyBest = null;
   Object.keys(state.bestTimes).forEach(function(k){
-    if (/^daily-/.test(k) && state.bestTimes[k] > 0)
+    if (/^daily-/.exec(k) && state.bestTimes[k] > 0)
       dailyBest = dailyBest === null
         ? state.bestTimes[k] : Math.min(dailyBest, state.bestTimes[k]);
   });
@@ -4341,7 +3805,7 @@ function renderStats(){
       "</b><span>Daily best time</span></div>" +
     "<div><b>" + fmt(state.coins) + "</b><span>Coins</span></div></div>";
   var recent = Object.keys(state.bestTimes)
-    .filter(function(k){ return /^level-\d+$/.test(k); })
+    .filter(function(k){ return /^level-\d+$/.exec(k); })
     .map(function(k){ return { level:+k.slice(6), time:state.bestTimes[k] }; })
     .sort(function(a, b){ return b.level - a.level; })
     .slice(0, 8);
@@ -4433,11 +3897,10 @@ function updateFeatureCards(){
   }
 }
 
-/* ---------------- Result extras: share + gentle login prompt ---------------- */
+/* ---------------- Result extras: share ---------------- */
 function hideResultExtras(){
-  var share = $("resultShare"), login = $("resultLogin");
+  var share = $("resultShare");
   if (share) share.classList.remove("show");
-  if (login) login.classList.remove("show");
 }
 function showShareResult(text){
   var btn = $("resultShare");
@@ -4450,15 +3913,7 @@ function showShareResult(text){
     });
   };
 }
-/* The login prompt appears only after the first clear, and
-   only once — first play is never blocked by an account ask. */
-function showLoginPromptIfFirst(wasFirstClear){
-  if (!wasFirstClear || state.loginPromptShown) return;
-  state.loginPromptShown = true;
-  var btn = $("resultLogin");
-  if (btn) btn.classList.add("show");
-  Save.save();
-}
+
 
 /* ---------------- Accessibility & feel settings ---------------- */
 function applySettings(startMusicNow){
@@ -4475,485 +3930,44 @@ function applySettings(startMusicNow){
   else stopMusic();
 }
 
-/* ---------------- Notifications ----------------
-   The sample is fully offline: an in-app inbox and toasts,
-   plus the browser Notification API only after the player
-   explicitly taps the permission button. Real phone push is
-   a published-Android/Firebase connection, not simulated as
-   if it already existed. Settings live in the same Save
-   snapshot as the rest of the game, saved on this device. */
-var notificationTab = "inbox";
-var notificationFeedback = "";
-var lastReminderCheckMinute = "";
-var NOTIFICATION_TYPES = [
-  { id:"reward", title:"Daily rewards & comeback",
-    desc:"Check-in coins, Calm Chests, and a welcome-back gift after a break." },
-  { id:"streak", title:"Streak reminders",
-    desc:"A gentle heads-up when a win streak is worth protecting." },
-  { id:"quest", title:"Quests & events",
-    desc:"The Daily Challenge, finished quests, and limited-time boards." },
-  { id:"achievement", title:"Achievements",
-    desc:"New stickers, weekly milestones, themes, and Daily Rewards." }
-];
-function cleanNotificationSettings(raw){
-  raw = (raw && typeof raw === "object" && !Array.isArray(raw)) ? raw : {};
-  var types = (raw.types && typeof raw.types === "object") ? raw.types : {};
-  function time(v, fb){ return /^([01]\d|2[0-3]):[0-5]\d$/.test(v || "") ? v : fb; }
-  return {
-    enabled:raw.enabled !== false,
-    reminderTime:time(raw.reminderTime, "19:00"),
-    quietStart:time(raw.quietStart, "22:00"),
-    quietEnd:time(raw.quietEnd, "08:00"),
-    types:{ reward:types.reward !== false, streak:types.streak !== false,
-      quest:types.quest !== false, achievement:types.achievement !== false }
-  };
-}
-function escapeNotificationText(s){
-  return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
-    return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c];
-  });
-}
-function notificationIcon(type){
-  if (type === "reward") return rewardIcon("chest");
-  if (type === "streak") return rewardIcon("flame");
-  if (type === "achievement") return rewardIcon("star");
-  return rewardIcon("cal");
-}
-function unreadNotificationCount(){
-  return state.notifications.filter(function(n){ return !n.read; }).length;
-}
-function updateNotificationBadge(){
-  var badge = $("notificationsBadge"), btn = $("notificationsBtn");
-  if (!badge || !btn) return;
-  var unread = unreadNotificationCount();
-  badge.textContent = unread > 9 ? "9+" : unread ? String(unread) : "";
-  badge.classList.toggle("show", unread > 0);
-  btn.setAttribute("aria-label", unread
-    ? "Notifications, " + unread + (unread === 1 ? " unread notification" : " unread notifications")
-    : "Notifications, no unread notifications");
-}
-function notificationAllowed(type){
-  var s = state.notificationSettings;
-  return !!(s.enabled && s.types[type]);
-}
-function addNotification(type, title, body, opts){
-  opts = opts || {};
-  if (!opts.force && !notificationAllowed(type)) return null;
-  if (opts.key && state.notificationKeys[opts.key]) return null;
-  var item = {
-    id:++state.notificationSeq, type:type, title:title, body:body,
-    createdAt:Date.now(), read:false, action:opts.action || "", key:opts.key || ""
-  };
-  if (opts.key) state.notificationKeys[opts.key] = true;
-  state.notifications.unshift(item);
-  state.notifications = state.notifications.slice(0, 40);
-  updateNotificationBadge();
-  Save.save();
-  if ($("notificationsOverlay").classList.contains("open") && notificationTab === "inbox")
-    renderNotifications();
-  if (opts.toast !== false){
-    if (opts.toastDelay) setTimeout(function(){ showNotificationToast(item); }, opts.toastDelay);
-    else showNotificationToast(item);
-  }
-  if (opts.browser) sendBrowserNotification(item, false);
-  return item;
-}
-function resolveNotificationKey(key){
-  var changed = false;
-  state.notifications.forEach(function(n){
-    if (n.key === key && !n.read){ n.read = true; changed = true; }
-  });
-  if (changed){ updateNotificationBadge(); Save.save(); }
-}
-function markNotificationRead(id){
-  state.notifications.forEach(function(n){ if (n.id === id) n.read = true; });
-  updateNotificationBadge();
-  Save.save();
-}
-function showNotificationToast(item){
-  var stack = $("toastStack");
-  if (!stack) return;
-  while (stack.children.length >= 3) stack.removeChild(stack.firstChild);
-  var toast = document.createElement("button");
-  toast.type = "button";
-  toast.className = "app-toast";
-  toast.dataset.type = item.type;
-  toast.setAttribute("aria-label", item.title + ". " + item.body + " Tap to open notifications.");
-  toast.innerHTML = '<span class="notification-ic">' + notificationIcon(item.type) + "</span>" +
-    "<span><b>" + escapeNotificationText(item.title) + "</b><span>" +
-    escapeNotificationText(item.body) + "</span></span>";
-  toast.addEventListener("click", function(){
-    markNotificationRead(item.id);
-    if (toast.parentNode) toast.parentNode.removeChild(toast);
-    openNotifications("inbox");
-  });
-  stack.appendChild(toast);
-  setTimeout(function(){ toast.classList.add("leaving"); }, 5200);
-  setTimeout(function(){ if (toast.parentNode) toast.parentNode.removeChild(toast); }, 5500);
-}
-function formatNotificationTime(ts){
-  var d = new Date(ts), now = new Date();
-  var time = d.toLocaleTimeString("en-US", { hour:"numeric", minute:"2-digit" });
-  if (dateKeyOf(d) === dateKeyOf(now)) return "Today · " + time;
-  var yesterday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
-  if (dateKeyOf(d) === dateKeyOf(yesterday)) return "Yesterday · " + time;
-  return d.toLocaleDateString("en-US", { month:"short", day:"numeric" }) + " · " + time;
-}
-function notificationActionLabel(action){
-  if (action === "daily") return "Play Daily Challenge";
-  if (action === "premium") return "Open Daily Rewards";
-  if (action === "themes") return "Open Themes";
-  if (action === "stats") return "Open Achievements";
-  if (action === "calendar") return "Open streak calendar";
-  if (action === "practice") return "Open Practice";
-  return "Open rewards";
-}
-function runNotificationAction(item){
-  markNotificationRead(item.id);
-  $("notificationsOverlay").classList.remove("open");
-  if (item.action === "daily"){
-    startDaily();
-    window.scrollTo({ top:0, behavior:"smooth" });
-  } else if (item.action === "premium") openPremium();
-  else if (item.action === "stats") openStats();
-  else if (item.action === "calendar") openCalendar();
-  else if (item.action === "practice") openPractice();
-  else if (item.action === "themes"){
-    renderThemes();
-    $("themeOverlay").classList.add("open");
-  } else openRewards();
-}
-function browserNotificationState(){
-  if (!("Notification" in window)) return "unsupported";
-  return Notification.permission || "default";
-}
-function minutesOfTime(v){
-  var p = String(v || "0:0").split(":");
-  return (+p[0] || 0) * 60 + (+p[1] || 0);
-}
-function isQuietTime(date){
-  var s = state.notificationSettings;
-  var start = minutesOfTime(s.quietStart), end = minutesOfTime(s.quietEnd);
-  var now = date.getHours() * 60 + date.getMinutes();
-  if (start === end) return false;
-  return start < end ? now >= start && now < end : now >= start || now < end;
-}
-function sendBrowserNotification(item, explicit){
-  if (browserNotificationState() !== "granted") return false;
-  if (!explicit){
-    if (isQuietTime(new Date())) return false;
-    if (state.notificationPushDate !== todayKey()){
-      state.notificationPushDate = todayKey();
-      state.notificationPushCount = 0;
-    }
-    if (state.notificationPushCount >= 2) return false;
-  }
-  try {
-    new Notification(item.title, { body:item.body, tag:"tingly-arrows-" + item.id });
-    if (!explicit){ state.notificationPushCount++; Save.save(); }
-    return true;
-  } catch(e){ return false; }
-}
-function requestBrowserNotifications(){
-  var permission = browserNotificationState();
-  if (permission === "unsupported"){
-    notificationFeedback = "This browser does not support notifications. The in-app inbox still works.";
-    renderNotifications(); return;
-  }
-  if (permission === "denied"){
-    notificationFeedback = "Browser notifications are blocked. You can allow them in your browser settings, or just use the in-app inbox.";
-    renderNotifications(); return;
-  }
-  if (permission === "granted"){
-    notificationFeedback = "Browser notifications are already allowed.";
-    renderNotifications(); return;
-  }
-  try {
-    var result = Notification.requestPermission();
-    if (result && typeof result.then === "function"){
-      result.then(function(next){
-        notificationFeedback = next === "granted"
-          ? "Browser notifications allowed. Reminders still respect quiet hours and the daily limit."
-          : next === "denied"
-            ? "No problem — browser notifications stay off, and the in-app inbox still works."
-            : "Permission was not changed. The in-app inbox still works.";
-        renderNotifications();
-      }).catch(function(){
-        notificationFeedback = "The browser could not show a permission prompt here. The in-app inbox still works.";
-        renderNotifications();
-      });
-    }
-  } catch(e){
-    notificationFeedback = "The browser could not show a permission prompt here. The in-app inbox still works.";
-    renderNotifications();
-  }
-}
-function testNotification(){
-  if (!state.notificationSettings.enabled){
-    notificationFeedback = "Notifications are off. Turn the master switch on to send a test.";
-    renderNotifications(); return;
-  }
-  var item = addNotification("quest", "Test notification",
-    "Your Tingly Arrows inbox and toasts are working.", { force:true });
-  var sent = item && sendBrowserNotification(item, true);
-  notificationFeedback = sent
-    ? "Test sent in-app and through your browser."
-    : browserNotificationState() === "granted"
-      ? "Test shown in-app. This browser could not display an outside notification here."
-      : "Test shown in-app only. Browser notifications were not sent because permission is not allowed.";
-  renderNotifications();
-}
-function seedNotifications(){
-  ensureRetentionPeriods();
-  var today = todayKey();
-  if (state.comebackPending)
-    addNotification("reward", "Welcome back gift ready",
-      "A +" + COMEBACK_COINS + " coin comeback gift is waiting in Rewards & Quests.",
-      { key:"comeback-" + today, action:"rewards", toast:false });
-  if (state.lastCheckInDate !== today)
-    addNotification("reward", "Daily reward ready",
-      "Day " + (state.checkInCount + 1) + " check-in is ready for +" + nextCheckInReward() + " coins.",
-      { key:"daily-reward-" + today, action:"rewards", toast:false });
-  if (!state.dailyDone)
-    addNotification("quest", "Today's Daily Challenge is ready",
-      "A fresh shape board with double coins is waiting whenever you want a calm minute.",
-      { key:"daily-challenge-" + today, action:"daily", toast:false });
-  if (state.winStreak >= 2 && !(state.dailyStats.wins > 0))
-    addNotification("streak", "Keep your win streak going",
-      "You have " + state.winStreak + " wins in a row. One calm board keeps the run alive.",
-      { key:"streak-reminder-" + today, toast:false });
-  todaysQuestIds().forEach(function(id){
-    if (questComplete(id) && !state.claimedQuests[id])
-      addNotification("quest", "Quest reward ready",
-        DAILY_QUESTS[id].title + " is done — claim +" + DAILY_QUESTS[id].reward + " coins.",
-        { key:"quest-ready-" + today + "-" + id, action:"rewards", toast:false });
-  });
-  if (chestsReady() > 0)
-    addNotification("reward", "Calm Chest ready",
-      "A Calm Chest worth +" + CHEST_COINS + " coins is ready to open.",
-      { key:"chest-ready-" + today + "-" + state.chestsClaimedToday, action:"rewards", toast:false });
-  updateNotificationBadge();
-}
-function checkDailyReminder(){
-  var now = new Date();
-  var hh = String(now.getHours()).padStart(2, "0");
-  var mm = String(now.getMinutes()).padStart(2, "0");
-  var minuteKey = todayKey() + " " + hh + ":" + mm;
-  if (lastReminderCheckMinute === minuteKey) return;
-  lastReminderCheckMinute = minuteKey;
-  var s = state.notificationSettings;
-  if (!s.enabled || !s.types.reward || state.notificationReminderDate === todayKey()) return;
-  if (hh + ":" + mm !== s.reminderTime || isQuietTime(now)) return;
-  state.notificationReminderDate = todayKey();
-  var body = state.lastCheckInDate !== todayKey()
-    ? "Your daily reward is ready for +" + nextCheckInReward() + " coins."
-    : !state.dailyDone
-      ? "Today's Daily Challenge is still open, with double coins."
-      : "A calm Tingly Arrows board is ready whenever you are.";
-  addNotification("reward", "Your daily Tingly Arrows reminder", body,
-    { key:"daily-reminder-" + todayKey(), action:state.dailyDone ? "rewards" : "daily", browser:true });
-}
-function notificationSwitchHTML(id, checked, disabled, label){
-  return '<button type="button" class="notify-switch" id="' + id + '" role="switch" aria-checked="' +
-    String(!!checked) + '" aria-label="' + escapeNotificationText(label) + '"' +
-    (disabled ? " disabled" : "") + "></button>";
-}
-function renderNotificationInbox(){
-  var unread = unreadNotificationCount();
-  var hasRead = state.notifications.some(function(n){ return n.read; });
-  var html = '<div class="inbox-tools"><p>' +
-    (state.notifications.length
-      ? unread + (unread === 1 ? " unread" : " unread") + " · " + state.notifications.length + " total"
-      : "Your inbox is clear.") + "</p>" +
-    '<button type="button" class="mini-btn" id="markAllReadBtn"' + (unread ? "" : " disabled") + ">Mark all read</button>" +
-    '<button type="button" class="mini-btn" id="clearReadBtn"' + (hasRead ? "" : " disabled") + ">Clear read</button></div>";
-  if (!state.notifications.length){
-    html += '<div class="notification-empty"><span class="notification-ic">' + notificationIcon("quest") +
-      "</span><b>All caught up</b><p>Daily rewards, quest finishes, streak reminders, comeback gifts, and achievements will appear here.</p></div>";
-  } else {
-    html += '<div class="notification-list">';
-    state.notifications.forEach(function(n){
-      html += '<article class="notification-item ' + (n.read ? "read" : "unread") + '" data-type="' + n.type + '">' +
-        '<span class="notification-ic">' + notificationIcon(n.type) + "</span>" +
-        '<span class="notification-copy"><span class="notification-title-row"><b>' +
-        escapeNotificationText(n.title) + "</b>" + (n.read ? "" : '<span class="unread-dot" aria-label="Unread"></span>') +
-        "</span><p>" + escapeNotificationText(n.body) + "</p>" +
-        '<span class="notification-time">' + formatNotificationTime(n.createdAt) + "</span>" +
-        '<span class="notification-actions">' +
-        (n.action ? '<button type="button" class="mini-btn primary" data-notification-action="' + n.id + '">' +
-          notificationActionLabel(n.action) + "</button>" : "") +
-        (n.read ? "" : '<button type="button" class="mini-btn" data-notification-read="' + n.id + '">Mark read</button>') +
-        "</span></span></article>";
-    });
-    html += "</div>";
-  }
-  $("notificationsBody").innerHTML = html;
-  $("markAllReadBtn").addEventListener("click", function(){
-    state.notifications.forEach(function(n){ n.read = true; });
-    updateNotificationBadge(); Save.save(); renderNotifications();
-  });
-  $("clearReadBtn").addEventListener("click", function(){
-    state.notifications = state.notifications.filter(function(n){ return !n.read; });
-    updateNotificationBadge(); Save.save(); renderNotifications();
-  });
-  Array.prototype.forEach.call(document.querySelectorAll("[data-notification-read]"), function(btn){
-    btn.addEventListener("click", function(){
-      markNotificationRead(+btn.dataset.notificationRead);
-      renderNotifications();
-    });
-  });
-  Array.prototype.forEach.call(document.querySelectorAll("[data-notification-action]"), function(btn){
-    btn.addEventListener("click", function(){
-      var item = state.notifications.filter(function(n){
-        return n.id === +btn.dataset.notificationAction;
-      })[0];
-      if (item) runNotificationAction(item);
-    });
-  });
-}
-function renderNotificationSettings(){
-  var s = state.notificationSettings;
-  var permission = browserNotificationState();
-  var permissionText = permission === "granted" ? "Browser permission: allowed"
-    : permission === "denied" ? "Browser permission: blocked"
-    : permission === "unsupported" ? "Browser permission: not supported here"
-    : "Browser permission: not asked yet";
-  var html = '<section class="notify-section"><h3>Reminder settings</h3><div class="notify-rows">' +
-    '<div class="notify-row"><span class="notify-row-copy"><b>Notifications</b>' +
-    "<p>Master switch. Turn this off and Tingly Arrows goes quiet instantly.</p></span>" +
-    notificationSwitchHTML("notifyMaster", s.enabled, false, "Notifications") + "</div></div></section>" +
-    '<section class="notify-section"><h3>Times</h3><div class="time-grid">' +
-    '<label class="time-field wide"><span>Daily reminder time</span><input type="time" id="notifyReminderTime" aria-label="Daily reminder time" value="' +
-    s.reminderTime + '"' + (s.enabled ? "" : " disabled") + "></label>" +
-    '<label class="time-field"><span>Quiet hours start</span><input type="time" id="notifyQuietStart" aria-label="Quiet hours start" value="' +
-    s.quietStart + '"' + (s.enabled ? "" : " disabled") + "></label>" +
-    '<label class="time-field"><span>Quiet hours end</span><input type="time" id="notifyQuietEnd" aria-label="Quiet hours end" value="' +
-    s.quietEnd + '"' + (s.enabled ? "" : " disabled") + "></label></div></section>" +
-    '<section class="notify-section"><h3>What to send</h3><div class="notify-rows">';
-  NOTIFICATION_TYPES.forEach(function(type){
-    html += '<div class="notify-row"><span class="notification-ic">' + notificationIcon(type.id) +
-      '</span><span class="notify-row-copy"><b>' + type.title + "</b><p>" + type.desc + "</p></span>" +
-      notificationSwitchHTML("notifyType-" + type.id, s.types[type.id], !s.enabled, type.title) + "</div>";
-  });
-  html += '</div></section><section class="notify-section"><div class="permission-box">' +
-    "<b>Phone notifications</b><p><strong>Sample simulation:</strong> real phone push notifications " +
-    "activate in the published Android app through Firebase. This offline sample uses the in-app inbox " +
-    "and toasts, plus the browser Notification API only if you explicitly allow it here. " +
-    "Settings are kept with this sample session.</p>" +
-    '<span class="permission-status" id="notificationPermissionStatus">' + permissionText + "</span>" +
-    '<span class="permission-actions"><button type="button" class="small-btn" id="browserPermissionBtn"' +
-    (permission === "default" ? "" : " disabled") + ">" +
-    (permission === "granted" ? "Browser notifications allowed"
-      : permission === "denied" ? "Blocked in browser"
-      : permission === "unsupported" ? "Browser notifications unavailable"
-      : "Enable browser notifications") + "</button>" +
-    '<button type="button" class="small-btn gold" id="testNotificationBtn">Send test notification</button></span></div>' +
-    '<div class="anti-spam-box"><b>Calm by design:</b> at most 1–2 phone reminders a day, none during ' +
-    "quiet hours, and easy opt-out with the master switch. If the reminder time falls inside quiet hours, " +
-    "that reminder is skipped. In-app toasts only appear for rewards and milestones you just earned.</div>" +
-    '<p class="notify-feedback" id="notificationFeedback" aria-live="polite">' +
-    escapeNotificationText(notificationFeedback) + "</p></section>";
-  $("notificationsBody").innerHTML = html;
-  $("notifyMaster").addEventListener("click", function(){
-    s.enabled = !s.enabled;
-    notificationFeedback = s.enabled ? "Notifications on." : "Notifications off. No reminders or new toasts will be sent.";
-    Save.save();
-    if (s.enabled) seedNotifications();
-    renderNotifications();
-  });
-  NOTIFICATION_TYPES.forEach(function(type){
-    var btn = $("notifyType-" + type.id);
-    if (btn) btn.addEventListener("click", function(){
-      s.types[type.id] = !s.types[type.id];
-      notificationFeedback = type.title + (s.types[type.id] ? " on." : " off.");
-      Save.save();
-      if (s.types[type.id]) seedNotifications();
-      renderNotifications();
-    });
-  });
-  [["notifyReminderTime","reminderTime"],["notifyQuietStart","quietStart"],["notifyQuietEnd","quietEnd"]]
-    .forEach(function(pair){
-      var input = $(pair[0]);
-      if (!input) return;
-      input.addEventListener("change", function(){
-        if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(input.value)) return;
-        s[pair[1]] = input.value;
-        notificationFeedback = "Reminder settings saved for this sample session.";
-        lastReminderCheckMinute = "";
-        Save.save();
-        $("notificationFeedback").textContent = notificationFeedback;
-        checkDailyReminder();
-      });
-    });
-  $("browserPermissionBtn").addEventListener("click", requestBrowserNotifications);
-  $("testNotificationBtn").addEventListener("click", testNotification);
-}
-function renderNotifications(){
-  var inbox = notificationTab === "inbox";
-  $("notificationInboxTab").classList.toggle("active", inbox);
-  $("notificationSettingsTab").classList.toggle("active", !inbox);
-  $("notificationInboxTab").setAttribute("aria-selected", String(inbox));
-  $("notificationSettingsTab").setAttribute("aria-selected", String(!inbox));
-  if (inbox) renderNotificationInbox();
-  else renderNotificationSettings();
-  updateNotificationBadge();
-}
-function openNotifications(tab){
-  notificationTab = tab === "settings" ? "settings" : "inbox";
-  seedNotifications();
-  renderNotifications();
-  $("notificationsBody").scrollTop = 0;
-  $("notificationsOverlay").classList.add("open");
-}
-$("notificationsBtn").addEventListener("click", function(){ openNotifications("inbox"); });
-$("closeNotifications").addEventListener("click", function(){
-  $("notificationsOverlay").classList.remove("open");
-});
-$("notificationInboxTab").addEventListener("click", function(){
-  notificationTab = "inbox"; renderNotifications(); $("notificationsBody").scrollTop = 0;
-});
-$("notificationSettingsTab").addEventListener("click", function(){
-  notificationTab = "settings"; renderNotifications(); $("notificationsBody").scrollTop = 0;
-});
-$("notificationsOverlay").addEventListener("click", function(e){
-  if (e.target === this) this.classList.remove("open");
-});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 document.addEventListener("keydown", function(e){
-  if (e.key === "Escape") $("notificationsOverlay").classList.remove("open");
 });
 
-function fmtPlayTime(seconds){
-  var mins = Math.floor(seconds / 60);
-  if (mins < 60) return mins + "m";
-  return Math.floor(mins / 60) + "h " + (mins % 60) + "m";
-}
-function renderLoginButton(){
-  var signedIn = state.account && state.account.provider !== "guest";
-  $("loginLabel").textContent = signedIn ? state.account.displayName : "Login";
-  $("loginState").textContent = signedIn ? "Signed in" : "Guest";
-  $("loginBtn").setAttribute("aria-label", signedIn
-    ? "Profile. Signed in as " + state.account.displayName
-    : "Login. Currently playing as Guest Player");
-}
-function renderProfile(){
-  renderLoginButton();
-  $("profileTitle").textContent = state.account.displayName;
-  $("profileMode").textContent = "Guest mode \u00b7 progress saved on this device";
-  $("profileStats").innerHTML =
-    "<div><b>Level " + fmt(state.level) + "</b><span>Current stage</span></div>" +
-    "<div><b>" + fmt(state.highestCompleted) + "</b><span>Highest level cleared</span></div>" +
-    "<div><b>" + fmt(state.coins) + "</b><span>Coins</span></div>" +
-    "<div><b>" + fmt(state.totalStars) + "</b><span>Stars</span></div>" +
-    "<div><b>" + completedTaskCount() + " / " + PREMIUM_TASKS.length + "</b><span>Daily Rewards</span></div>" +
-    "<div><b>" + fmtPlayTime(state.activePlaySeconds) + "</b><span>Active play</span></div>" +
-    "<div><b>" + stickerCount() + " / " + SHAPES.length + "</b><span>Shape stickers</span></div>" +
-    "<div><b>" + fmt(state.weeklyWins) + "</b><span>Boards this week</span></div>";
-  $("accountStatus").textContent = "";
-}
-function openProfile(){
-  renderProfile();
-  $("profileOverlay").classList.add("open");
-}
+
+
+
+
 
 /* ---------------- UI text ---------------- */
 
@@ -4963,7 +3977,7 @@ function setMessage(text, kind){
   m.className = "message" + (kind ? " " + kind : "");
 }
 function updateUI(){
-  renderLoginButton();
+
   $("coinCount").textContent = fmt(state.coins);
   $("starCount").textContent = fmt(state.totalStars);
   $("hintCost").textContent = fmt(HINT_COST);
@@ -5133,10 +4147,7 @@ $("practiceBtn").addEventListener("click", openPractice);
 $("closePractice").addEventListener("click", function(){ $("practiceOverlay").classList.remove("open"); });
 $("statsBtn").addEventListener("click", openStats);
 $("closeStats").addEventListener("click", function(){ $("statsOverlay").classList.remove("open"); });
-$("resultLogin").addEventListener("click", function(){
-  closeResult();
-  openProfile();
-});
+
 /* Mis-tap protection: a tap near an arrow snaps to the nearest
    arrow; a tap in empty space far from every arrow does nothing
    and never costs a heart. */
@@ -5169,28 +4180,23 @@ document.addEventListener("visibilitychange", function(){
   if (document.hidden) Save.save();
 });
 window.addEventListener("beforeunload", function(){ Save.save(); });
-$("coinPill").addEventListener("click", openShop);
+
+$("coinPill").addEventListener("click", openPremium);
 $("closePremium").addEventListener("click", function(){ $("premiumOverlay").classList.remove("open"); });
-$("closeShop").addEventListener("click", function(){ $("shopOverlay").classList.remove("open"); });
-$("profileBtn").addEventListener("click", openProfile);
-$("loginBtn").addEventListener("click", openProfile);
-$("profileClose").addEventListener("click", function(){ $("profileOverlay").classList.remove("open"); });
-$("googleLoginBtn").addEventListener("click", function(){
-  $("accountStatus").textContent = "Google sign-in connects in the published app \u2014 no account was accessed in this sample.";
-});
-$("adCancel").addEventListener("click", closeSampleAd);
+
+
+
+
+
+
 $("premiumOverlay").addEventListener("click", function(e){
   if (e.target === this) this.classList.remove("open");
 });
-$("shopOverlay").addEventListener("click", function(e){
-  if (e.target === this) this.classList.remove("open");
-});
+
 $("rewardsOverlay").addEventListener("click", function(e){
   if (e.target === this) this.classList.remove("open");
 });
-$("profileOverlay").addEventListener("click", function(e){
-  if (e.target === this) this.classList.remove("open");
-});
+
 $("themeOverlay").addEventListener("click", function(e){
   if (e.target === this) this.classList.remove("open");
 });
@@ -5207,9 +4213,7 @@ document.addEventListener("keydown", function(e){
     $("levelOverlay").classList.remove("open");
     $("themeOverlay").classList.remove("open");
     $("premiumOverlay").classList.remove("open");
-    $("shopOverlay").classList.remove("open");
     $("rewardsOverlay").classList.remove("open");
-    $("profileOverlay").classList.remove("open");
     $("calendarOverlay").classList.remove("open");
     $("practiceOverlay").classList.remove("open");
     $("statsOverlay").classList.remove("open");
@@ -5224,19 +4228,15 @@ setInterval(function(){
                   $("themeOverlay").classList.contains("open") ||
                   $("premiumOverlay").classList.contains("open") ||
                   $("rewardsOverlay").classList.contains("open") ||
-                  $("shopOverlay").classList.contains("open") ||
-                  $("profileOverlay").classList.contains("open") ||
-                  $("adOverlay").classList.contains("open") ||
                   $("resultOverlay").classList.contains("open") ||
                   $("pauseOverlay").classList.contains("open") ||
                   $("settingsOverlay").classList.contains("open") ||
-                  $("notificationsOverlay").classList.contains("open") ||
                   $("calendarOverlay").classList.contains("open") ||
                   $("practiceOverlay").classList.contains("open") ||
                   $("statsOverlay").classList.contains("open") ||
                   $("helpOverlay").classList.contains("open");
   updateDailyTimer();
-  checkDailyReminder();
+
   if (state.started && !state.finished && !modalOpen && !document.hidden){
     state.elapsed += dt;
     addActivePlayTime(dt);
@@ -5277,8 +4277,6 @@ function renderSettings(){
   mark("setDark", state.settings.darkMode === true ||
     (state.settings.darkMode === null &&
      window.matchMedia("(prefers-color-scheme: dark)").matches));
-  $("setNotifications").querySelector(".state").textContent = state.notificationSettings.enabled
-    ? (unreadNotificationCount() ? unreadNotificationCount() + " unread" : "On") : "Off";
   $("resetConfirm").classList.remove("show");
 }
 function openSettings(){ renderSettings(); $("settingsOverlay").classList.add("open"); }
@@ -5337,11 +4335,8 @@ $("setDark").addEventListener("click", function(){
   state.settings.darkMode = !isDark;
   applySettings(false); Save.save(); renderSettings();
 });
-$("setNotifications").addEventListener("click", function(){
-  $("settingsOverlay").classList.remove("open");
-  openNotifications("settings");
-});
-$("setProfile").addEventListener("click", function(){ $("settingsOverlay").classList.remove("open"); openProfile(); });
+
+
 $("setHelp").addEventListener("click", function(){ $("settingsOverlay").classList.remove("open"); openHelp(); });
 $("setReset").addEventListener("click", function(){ $("resetConfirm").classList.add("show"); });
 $("resetCancel").addEventListener("click", function(){ $("resetConfirm").classList.remove("show"); });
@@ -5351,17 +4346,13 @@ $("resetYes").addEventListener("click", function(){
   state.highestCompleted = 0; state.winStreak = 0; state.dailyDone = false; state.dailyDate = "";
   state.theme = "meadow"; state.unlockedThemes = { meadow:true }; state.mode = "zen";
   state.activeTaskId = null; state.unlockedTasks = {}; state.completedTasks = {};
-  state.lastCheckInDate = ""; state.adRewardDate = ""; state.adRewardsToday = 0;
+  state.lastCheckInDate = "";
   state.activePlaySeconds = 0; state.playCoinProgress = 0;
   state.checkInCount = 0; state.lastVisitDate = todayKey(); state.comebackPending = false;
   state.questDate = ""; state.dailyStats = defaultDailyStats();
-  state.claimedQuests = {}; state.questNotified = {}; state.questBonusClaimed = false;
+  state.claimedQuests = {}; state.questSeen = {}; state.questBonusClaimed = false;
   state.chestsClaimedToday = 0; state.weeklyKey = ""; state.weeklyWins = 0;
   state.claimedWeekly = {}; state.stickers = {}; state.claimedCollection = {};
-  state.notifications = []; state.notificationSeq = 0; state.notificationKeys = {};
-  state.notificationSettings = cleanNotificationSettings(null);
-  state.notificationPushDate = ""; state.notificationPushCount = 0;
-  state.notificationReminderDate = ""; notificationFeedback = "";
   state.dailyHistory = {}; state.dailyProtected = {};
   state.dailyStreakShield = 0; state.shieldEarnedDate = "";
   state.bestDailyStreak = 0; state.dailyPlayDate = ""; state.isCatchUp = false;
@@ -5370,13 +4361,12 @@ $("resetYes").addEventListener("click", function(){
   state.lifetime = { boardsCleared:0, perfectClears:0, goldenArrows:0,
     bestCombo:0, correctTaps:0, blockedTaps:0 };
   state.achievementsClaimed = {}; state.achievementsUnlocked = {};
-  state.firstClearDone = false; state.loginPromptShown = false;
+  state.firstClearDone = false;
   state.seenHelp = false;
-  state.account = { provider:"guest", id:null, displayName:"Guest Player" };
   document.body.dataset.theme = "meadow";
   $("settingsOverlay").classList.remove("open");
   startLevel(1);
-  seedNotifications();
+
   Save.save();
   setMessage("Fresh start \u2014 tap the glowing arrow, its path is clear", "good");
 });
@@ -5397,54 +4387,14 @@ Save.load();
 noteVisit();
 applyStreakShield();
 checkAchievements(true);
-seedNotifications();
+
 document.body.dataset.theme = state.theme;
 applySettings(false);
 startLevel(state.level || 1);
 Save.save();
 /* First play is never blocked: new players get one pulsing
    safe arrow and a one-line hint on the board itself. The
-   full How to play sheet stays available from Pause/Settings,
-   and the Login prompt appears only after the first clear. */
-</script>
-<style id="store-build-pathb">
-#coinPill{cursor:default}
-#coinPill .coin-plus,#coinPill b.plus{display:none!important}
-#googleLoginBtn,#shopOverlay,#adOverlay,#openShopBtn,#rewardedAdBtn,.pack-card,#loginBtn,#profileBtn,#resultLogin,#setProfile,#profileOverlay{display:none!important}
-</style>
-<script>
-/* Store build (Path B clean release): placeholder commerce removed.
-   No coin purchases, no fake Google sign-in, no rewards, no web
-   notification permission. Coins are earned in-game only; progress
-   stays on this device (guest/local). Save key unchanged. */
-(function(){
-  try{ if(window.Notification){ Notification.requestPermission=function(){return Promise.resolve("denied");}; } }catch(e){}
-  function scrub(){
-    var pill=document.getElementById("coinPill");
-    if(pill){ pill.querySelectorAll("span,b,i").forEach(function(x){if(x.textContent.trim()==="+")x.remove();}); pill.title="Coins earned in game"; pill.setAttribute("aria-label","Coins earned in game"); }
-    ["googleLoginBtn","openShopBtn","rewardedAdBtn"].forEach(function(id){var el=document.getElementById(id); if(el) el.remove();});
-    document.querySelectorAll(".pack-card").forEach(function(el){el.remove();});
-    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
-    var n; while(n=walker.nextNode()){
-      if(/Coin Shop|test prices|reward|Continue as Guest|Daily Rewards|rewarded/i.test(n.nodeValue)){
-        n.nodeValue=n.nodeValue.replace(/Daily Rewards/gi,"Daily Rewards").replace(/bonus coins/gi,"bonus coins").replace(/bonuses/gi,"bonuses").replace(/Open Coin Shop/gi,"").replace(/Coin Shop/gi,"coins").replace(/\(test prices[^)]*\)/gi,"").replace(/reward/gi,"reward").replace(/Continue as Guest/gi,"");
-      }
-    }
-  }
-  document.addEventListener("click",function(e){
-    var t=e.target.closest?e.target.closest("#coinPill,#openShopBtn,#rewardedAdBtn,#googleLoginBtn,.pack-card"):null;
-    if(t){ e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); }
-  },true);
-  if(document.readyState!=="loading") scrub(); else document.addEventListener("DOMContentLoaded",scrub);
-  var scrubTicks=0; var scrubTimer=setInterval(function(){scrub(); if(++scrubTicks>15) clearInterval(scrubTimer);},700);
-  document.addEventListener("click",function(){setTimeout(scrub,120);setTimeout(scrub,600);},true);
-  var pending=false;
-  new MutationObserver(function(){
-    if(pending) return;
-    if(!document.getElementById("openShopBtn")&&!document.getElementById("rewardedAdBtn")&&!document.querySelector(".pack-card")) return;
-    pending=true; setTimeout(function(){pending=false;scrub();},50);
-  }).observe(document.documentElement,{childList:true,subtree:true});
-})();
+   full How to play sheet stays available from Pause/Settings. */
 </script>
 </body>
 </html>
